@@ -25,12 +25,12 @@ Follow on the work we are doing as part of our working groups:
     <td rowspan="3">Enablement and Optimization</td>
     <td><a href="https://github.com/riseproject-dev/system-libraries-wg">System Libraries</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/11">project board</a></td>
-    <td>@Ruinland</td>
+    <td><a href="https://github.com/Ruinland">@Ruinland</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/riseproject-dev/compilers-and-toolchains-wg">Compilers &amp; Toolchains</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/12">project board</a></td>
-    <td>@peter-bergner</td>
+    <td><a href="https://github.com/peter-bergner">@peter-bergner</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/riseproject-dev/language-runtimes-wg">Language Runtimes</a></td>
@@ -41,12 +41,12 @@ Follow on the work we are doing as part of our working groups:
     <td rowspan="2">Developer Tooling</td>
     <td><a href="https://github.com/riseproject-dev/developer-infrastructure-wg">Developer Infrastructure</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/16">project board</a></td>
-    <td>@Puneetha-Ramachandra @bihai@google.com</td>
+    <td><a href="https://github.com/Puneetha-Ramachandra">@Puneetha-Ramachandra</a>, Bi Hai</td>
   </tr>
   <tr>
     <td><a href="https://github.com/riseproject-dev/simulator-emulator-wg">Simulator / Emulator</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/19">project board</a></td>
-    <td>@danielhb</td>
+    <td><a href="https://github.com/danielhb">@danielhb</a></td>
   </tr>
   <tr>
     <td rowspan="4">Platform</td>
@@ -57,29 +57,29 @@ Follow on the work we are doing as part of our working groups:
   <tr>
     <td><a href="https://github.com/riseproject-dev/distro-integration-wg">Distro Integration</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/15">project board</a></td>
-    <td>@brianredbeard</td>
+    <td><a href="https://github.com/brianredbeard">@brianredbeard</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/riseproject-dev/kernel-and-virtualization-wg">Kernel &amp; Virtualization</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/14">project board</a></td>
-    <td>@vlsunil</td>
+    <td><a href="https://github.com/vlsunil">@vlsunil</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/riseproject-dev/security-software-wg">Security Software</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/20">project board</a></td>
-    <td>@raw-bin</td>
+    <td><a href="https://github.com/raw-bin">@raw-bin</a></td>
   </tr>
   <tr>
     <td>AI/ML</td>
     <td><a href="https://github.com/riseproject-dev/ai-ml-wg">AI/ML</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/17">project board</a></td>
-    <td>@mshockwave @zhanghb97 @chadnorvell</td>
+    <td><a href="https://github.com/mshockwave">@mshockwave</a>, <a href="https://github.com/zhanghb97">@zhanghb97</a>, <a href="https://github.com/chadnorvell">@chadnorvell</a></td>
   </tr>
   <tr>
     <td>Microcontroller Software</td>
     <td><a href="https://github.com/riseproject-dev/microcontroller-software-wg">Microcontroller Software</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/18">project board</a></td>
-    <td>@raw-bin</td>
+    <td><a href="https://github.com/raw-bin">@raw-bin</a></td>
   </tr>
 </tbody>
 </table>
