@@ -15,6 +15,7 @@ Follow on the work we are doing as part of our working groups:
 <thead>
   <tr>
     <th>Working Group</th>
+    <th>Mailing List</th>
     <th>Repository</th>
     <th>Links</th>
     <th>Lead</th>
@@ -23,6 +24,7 @@ Follow on the work we are doing as part of our working groups:
 <tbody>
   <tr>
     <td rowspan="3">Enablement and Optimization</td>
+    <td rowspan="3"><a href="https://lists.riseproject.dev/g/enablement-optimization-wg">enablement-optimization-wg@</a></td>
     <td><a href="https://github.com/riseproject-dev/system-libraries-wg">System Libraries</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/11">project board</a></td>
     <td><a href="https://github.com/Ruinland">@Ruinland</a></td>
@@ -39,6 +41,7 @@ Follow on the work we are doing as part of our working groups:
   </tr>
   <tr>
     <td rowspan="2">Developer Tooling</td>
+    <td rowspan="2"><a href="https://lists.riseproject.dev/g/developer-tooling-wg">developer-tooling-wg@</a></td>
     <td><a href="https://github.com/riseproject-dev/developer-infrastructure-wg">Developer Infrastructure</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/16">project board</a></td>
     <td><a href="https://github.com/Puneetha-Ramachandra">@Puneetha-Ramachandra</a>, Bi Hai</td>
@@ -50,6 +53,7 @@ Follow on the work we are doing as part of our working groups:
   </tr>
   <tr>
     <td rowspan="4">Platform</td>
+    <td rowspan="4"><a href="https://lists.riseproject.dev/g/platform-wg">platform-wg@</a></td>
     <td><a href="https://github.com/riseproject-dev/firmware-wg">Firmware</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/13">project board</a></td>
     <td>Shatrunjay Prabhat</td>
@@ -71,12 +75,14 @@ Follow on the work we are doing as part of our working groups:
   </tr>
   <tr>
     <td>AI/ML</td>
+    <td><a href="https://lists.riseproject.dev/g/ai-ml-wg">ai-ml-wg@</a></td>
     <td><a href="https://github.com/riseproject-dev/ai-ml-wg">AI/ML</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/17">project board</a></td>
     <td><a href="https://github.com/mshockwave">@mshockwave</a>, <a href="https://github.com/zhanghb97">@zhanghb97</a>, <a href="https://github.com/chadnorvell">@chadnorvell</a></td>
   </tr>
   <tr>
     <td>Microcontroller Software</td>
+    <td><a href="https://lists.riseproject.dev/g/microcontroller-software-wg">microcontroller-software-wg@</a></td>
     <td><a href="https://github.com/riseproject-dev/microcontroller-software-wg">Microcontroller Software</a></td>
     <td align="center"><a href="https://github.com/orgs/riseproject-dev/projects/18">project board</a></td>
     <td><a href="https://github.com/raw-bin">@raw-bin</a></td>
